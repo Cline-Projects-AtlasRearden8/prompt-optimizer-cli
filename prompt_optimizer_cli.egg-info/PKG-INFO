@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: prompt-optimizer-cli
+Version: 0.1.0
+Summary: Python CLI that optimizes prompts for any OpenAI-compatible endpoint with side-by-side latency, cost-per-token, and quality metric comparison
+Requires-Python: >=3.10
+License-File: LICENSE
+Requires-Dist: click>=8.0
+Requires-Dist: httpx>=0.27.0
+Dynamic: license-file
